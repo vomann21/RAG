@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Env
+.env
+
+# FAISS index (optional)
+faiss_index/
+
+# Temp files
+*.tmp
+
+# Virtual env
+.venv/
+venv/
